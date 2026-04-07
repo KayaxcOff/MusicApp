@@ -1,0 +1,74 @@
+QMainWindow {
+    background-color: rgba(7, 159, 145, 0.8);
+}
+
+QPushButton {
+    background-color: rgba(7, 176, 236, 0.98);
+    font-family: "Cascadia Mono";
+    border: none;
+    border-radius: 12px;
+    padding: 6px 12px;
+}
+
+QPushButton:hover {
+    background-color: rgba(7, 159, 145, 230);
+}
+
+QPushButton:pressed {
+    background-color: rgba(7, 159, 145, 255);
+}
+
+QListWidget {
+    background-color: rgba(255, 255, 255, 0.15);
+    border: none;
+    border-radius: 12px;
+    padding: 4px;
+    font-family: "Cascadia Mono";
+    color: white;
+}
+
+QListWidget::item {
+    padding: 6px;
+    border-radius: 8px;
+}
+
+QListWidget::item:hover {
+    background-color: rgba(7, 176, 236, 150);
+}
+
+QListWidget::item:selected {
+    background-color: rgba(7, 176, 236, 230);
+    border-left: 4px solid white;
+    padding-left: 12px;
+    color: white;
+}
+
+QSlider::groove:horizontal {
+    height: 6px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 3px;
+}
+
+QSlider::sub-page:horizontal {
+    background: rgba(7, 176, 236, 0.85);
+    border-radius: 3px;
+}
+
+QSlider::handle:horizontal {
+    background: rgba(7, 176, 236, 1);
+    width: 14px;
+    height: 14px;
+    margin: -4px 0;
+    border-radius: 7px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+QSlider::handle:horizontal:hover {
+    background: rgba(7, 176, 236, 1);
+    border: 2px solid rgba(255, 255, 255, 0.8);
+}
+
+QSlider::handle:horizontal:pressed {
+    background: rgba(7, 176, 236, 1);
+    border: 2px solid rgba(255, 255, 255, 1);
+}
